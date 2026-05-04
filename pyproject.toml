@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cuticula"
+version = "0.1.0"
+description = "Hair cuticle porosity wash-day conditioning TUI and analyzer"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "textual>=0.50",
+]
+
+[project.scripts]
+cuticula = "cuticula.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
